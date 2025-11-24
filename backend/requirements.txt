@@ -1,0 +1,4 @@
+fastapi==0.114.1
+uvicorn[standard]==0.30.0
+pydantic==2.8.2
+pyngrok==6.2.1

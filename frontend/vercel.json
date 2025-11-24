@@ -1,0 +1,7 @@
+{
+  "rewrites": [
+    { "source": "/api/:path*", "destination": "https://likely-legible-ladybug.ngrok-free.app/api/:path*" },
+    { "source": "/cards/:path*", "destination": "https://likely-legible-ladybug.ngrok-free.app/cards/:path*" }
+  ],
+  "cleanUrls": true
+}
