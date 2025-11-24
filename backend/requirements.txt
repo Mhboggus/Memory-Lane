@@ -2,3 +2,7 @@ fastapi==0.114.1
 uvicorn[standard]==0.30.0
 pydantic==2.8.2
 pyngrok==6.2.1
+# Optional/helper packages used by the backend and for robust deployments
+aiofiles==24.1.0
+python-multipart==0.0.6
+websockets==11.0.3
